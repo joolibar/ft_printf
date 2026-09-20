@@ -1,55 +1,53 @@
-# Prerequisites
+# Prerequisites & Dependencies
 *.d
 
-# Object files
+# Object Files & Directories
 *.o
 *.ko
 *.obj
 *.elf
+obj/
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
+# Libraries & Archives
 *.lib
 *.a
 *.la
 *.lo
+libftprintf.a
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
+# Executables & Test Binaries
 *.exe
 *.out
 *.app
-*.i*86
-*.x86_64
-*.hex
+test_printf
+a.out
 
-# Debug files
+# Debug & Symbol Files
 *.dSYM/
 *.su
 *.idb
 *.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
 *.dwo
+core
+core.*
+vgcore.*
+
+# OS Metadata & System Garbage
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+*.code-workspace
+.idea/
+.history/
+*.swp
+*.swo
+*~
